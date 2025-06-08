@@ -1,6 +1,6 @@
 # 📊 Table: `im_sprime_solved_s_prime`
 
-This table contains dose-response and compound screening data with additional computed S' (S-prime) metrics.
+This table builds upon the raw dose-response data by adding computed efficacy metrics and a derived S' (S-prime) score, indicating a measure of drug effect strength or selectivity.
 
 | Column Name         | Data Type              | Description |
 |---------------------|------------------------|-------------|
