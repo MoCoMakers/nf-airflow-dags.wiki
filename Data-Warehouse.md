@@ -2,7 +2,7 @@
 
 | Column Name           | Data Type        | Nullable | Description          |
 |-----------------------|------------------|----------|----------------------|
-| `broad_id`            | varchar(255)     | YES      | *[Add description]*  |
+| `broad_id`            | varchar(255)     | YES      | *ID used to identify drug-batch combinations*  |
 | `depmap_id`           | varchar(255)     | YES      | *[Add description]*  |
 | `ccle_name`           | varchar(1000)    | YES      | *[Add description]*  |
 | `screen_id`           | varchar(50)      | YES      | *[Add description]*  |
