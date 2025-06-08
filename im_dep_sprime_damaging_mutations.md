@@ -1,4 +1,4 @@
-# Table: im_dep_sprime_damaging_mutations
+# 📊 Table: im_dep_sprime_damaging_mutations
 
 This table contains damaging mutation data associated with specific genes and cell lines, used in computational biology data pipelines. Below are the details of each column.
 
