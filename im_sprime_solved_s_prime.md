@@ -25,9 +25,9 @@ This table contains dose-response and compound screening data with additional co
 | `phase`             | varchar(255)           | *Broad Repurposing Hub latest-clinical phase annotation, refers to the stage of (regulatory) development, see https://repo-hub.broadinstitute.org/repurposing-app* |
 | `passed_str_profiling` | boolean             | *Indicator for problems identified by STR profiling, a type of data QC (epMap), note  use only values with TRUE* |
 | `row_name`          | varchar(255)           | *ID used to identify cell line or control barcode in data matrices* |
-| `eff`               | double precision       | *[Add description here]* |
-| `eff_100`           | double precision       | *[Add description here]* |
-| `eff_ec50`          | double precision       | *[Add description here]* |
-| `s_prime`           | double precision       | *[Add description here]* |
+| `eff`               | double precision       | *The difference between concentration-response curve asymptotes (upper_limit - lower_limit), effetiveness maximum* |
+| `eff_100`           | double precision       | *EFF (effective maximum) times 100%, EFF as a percent* |
+| `eff_ec50`          | double precision       | *EFF as a percent divided by the EC50 in μM* |
+| `s_prime`           | double precision       | *asinh transformation of EFF/EC%), asinh is a natural log-like transformation* |
 
 
