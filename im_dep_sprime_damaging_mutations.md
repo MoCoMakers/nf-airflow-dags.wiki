@@ -2,6 +2,9 @@
 
 This table contains damaging mutation data associated with specific genes and cell lines, used in computational biology data pipelines. Below are the details of each column.
 
+**Source**: The data in this table was copied from the `OmicsSomaticMutationsMatrixDamaging.csv` file.
+
+
 | Column Name     | Data Type                | Description                          |
 |------------------|---------------------------|--------------------------------------|
 | `cell_line`     | character varying(255)    | _Cell line identifier or name_ |
