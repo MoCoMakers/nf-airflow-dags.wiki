@@ -1,4 +1,4 @@
-# `im_dep_raw_secondary_dose_curve` Table
+# 📊 Table: `im_dep_raw_secondary_dose_curve`
 
 | Column Name           | Data Type        | Nullable | Description          |
 |-----------------------|------------------|----------|----------------------|
