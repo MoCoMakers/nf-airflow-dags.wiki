@@ -1,5 +1,10 @@
 # 📊 Table: `im_dep_raw_secondary_dose_curve`
 
+This table contains raw dose-response parameters for compounds tested on various cancer cell lines.  
+
+🗂 **Source**: The data was imported directly from the `secondary-screen-dose-response-curve-parameters.csv` file.  
+It includes pharmacological metrics such as `ec50`, `ic50`, `auc`, as well as contextual compound annotations like `moa`, `target`, and `disease_area`.
+
 | Column Name           | Data Type        | Nullable | Description          |
 |-----------------------|------------------|----------|----------------------|
 | `broad_id`            | varchar(255)     | YES      | *ID used to identify drug-batch combinations*  |
